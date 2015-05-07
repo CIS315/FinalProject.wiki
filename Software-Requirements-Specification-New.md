@@ -182,10 +182,13 @@ The user moves to the next level.
 
 2.1.3	Functional Requirements
 Once the user clears a level the system must save the progress and move the player to the next level.
+
 3.2	User will be able to save and load the progress
+
 3.2.1	Description and Priority
 After each level the user will be able to save the game to reload it and continue later.
 This feature has a high priority. 
+
 3.2.2	Response Sequences
 UC 02	Save Game
 Description:	The game will be saved for later use.
@@ -206,10 +209,10 @@ After a save file is selected, the game loads the file.
 
 
 3.2.3	Functional Requirements
-Once the user clears a level the system must save the progress and move the player to the next level
+Once the user clears a level the system must save the progress and move the player to the next level.
 
-.
 3.3	Pause and resume the game.
+
 3.3.1 Description and Priority
 The user should be able to pause and resume the game during the current level.
 Priority of this feature is high. 
@@ -234,13 +237,13 @@ Normal Sequence:	The player selects the resume button.
 The system shall provide the ability to pause and resume the game.
 
 
-4.	External Interface Requirements
-4.1	User Interfaces
+4. External Interface Requirements
+4.1 User Interfaces
 The user interface will consist of the main game window that will show the main character, the enemies, obstacles, and HUD that will display: current level, the health, lives, pause button and menu button. 
-4.2	Hardware Interfaces
+4.2 Hardware Interfaces
 The player will control the character using the keyboard. The arrows will be used to control the direction of the movement and the space for jumping and “X” for shooting.
 The mouse will be used to click the menu and pause buttons.
-4.3	Software Interfaces
+4.3 Software Interfaces
 The only software interface required is Microsoft Windows OS.
 5.	Other Nonfunctional Requirements
 5.1	Performance Requirements
