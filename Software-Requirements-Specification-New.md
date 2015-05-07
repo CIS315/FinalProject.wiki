@@ -1,93 +1,165 @@
 
-Software Requirements Specification
-for
-Alfahad Adventure
-Prepared by:
-Faisal Alqahtani
-Abdulaziz Basaqr
-Nasser ALhulaylah
-CIS 315
-Feb 26,2015
+                                        Software Requirements Specification
+
+                                                      for
+
+                                               Alfahad Adventure 
+
+                                                  Prepared by:
+
+                                                Faisal Alqahtani
+
+                                                Abdulaziz Basaqr  
+
+                                                Nasser ALhulaylah
+
+                                                    CIS 315 
+
+                                                   Feb 26,2015
+
  
-Table of Contents
+
+***
+
+
+###Table of Contents
+
+
 Table of Contents	ii
+
 Revision History	ii
+
 1.	Introduction	1
+
 1.1	Purpose	1
+
 1.2	Document Conventions	1
+
 1.3	Intended Audience and Reading Suggestions	1
+
 1.4	Project Scope	1
+
 1.5	References	1
+
 2.	Overall Description	2
+
 2.1	Product Perspective	2
+
 2.2	Product Features	2
+
 2.3	User Classes and Characteristics	2
+
 2.4	Operating Environment	2
+
 2.5	Design and Implementation Constraints	2
+
 2.6	User Documentation	2
+
 2.7	Assumptions and Dependencies	3
+
+
 3.	System Features	3
+
 3.1	System Feature 1	3
+
 3.2	System Feature 2 (and so on)	4
+
 4.	External Interface Requirements	4
+
 4.1	User Interfaces	4
+
 4.2	Hardware Interfaces	4
+
 4.3	Software Interfaces	4
+
 4.4	Communications Interfaces	4
+
 5.	Other Nonfunctional Requirements	5
+
 5.1	Performance Requirements	5
+
 5.2	Safety Requirements	5
+
 5.3	Security Requirements	5
+
 5.4	Software Quality Attributes	5
+
 6.	Other Requirements	Error! Bookmark not defined.
+
 Appendix A: Glossary	6
+
 Appendix B: Analysis Models	6
+
 Appendix C: Issues List	6
 
 
+
 Revision History
+
 Name	Date	Reason For Changes	Version
 			
 			
-
-
  
+
 1.	Introduction
+
 1.1	Purpose 
+
 The purpose of this document is to specify the functional and non-functional requirements for The Desert Adventure Game. This document will help the developers and stakeholders to understand the requirements and features of the game.
+
 1.2	Document Conventions
 We will use the references in each section by using the number of the section. For example (2.2) is the section that refers to its information. A glossary that explains uncommon terms will be included in appendix A.
+
 1.3	Intended Audience and Reading Suggestions
 The document is intended for the team members to help design and implement the game. Also, it could be helpful for the stakeholders to give enough information about the game and its functionality.
+
 1.4	Project Scope
 Desert adventure is a game for players who like adventure games with interesting story. The game is going to be about main character named Alfahad who tries to crosses the desert while Alfahad is overcoming obstacles such as scorpions, snakes, quicksand, etc. The game will include five levels; each level will be harder than the previous one. The benefit of this game is to provide entertainment for players in their free time. 
 
+
 2.	Overall Description
+
 2.1	Product Perspective
 The desert adventure is a self-contained game. The project’s goal is to improve our skills as software engineers.
+
 2.2	Product Features
-The game will be single player offline game. It will be developed for  Microsoft windows PCs .The main product  features are :
+The game will be single player offline game. It will be developed for  Microsoft windows PCs .The main product  
+features are :
+
 •	Save and load the game progress.
+
 •	Pause and resume the game.
+
 •	Display: health, lives.
+
 
 
 
 2.3	User Classes and Characteristics
 
 The game will have one primary user class, the player.  Members of this user class may be from ages seven to adult and will have basic computer literacy skills (including use of a keyboard and mouse).  There are no strict educational requirements for this user class outside of a basic understanding of 2-D coordinate systems.
+
 2.4	Operating Environment
+
 •	Any system running Microsoft Widows XP or higher.
+
 •	Keyboard and mouse.
+
 2.5	Design and Implementation Constraints
+
 The game will be created using GameMaker: Studio, so we will be limited to the capabilities of the software. We also have the time constraint to learn all about what GameMaker: Studio can do .
+
 
 2.6	User Documentation
 There will be a user guide for the game to explain how to play the game in detailed manner.The game will have an icon for quick help for the users.
+
 2.7	Assumptions and Dependencies
 There are no assumption or dependencies for the game.
+
 3.	System Features
+
 3.1	Multiple levels
+
 3.1.1	Description and Priority
  The game will feature multiple levels to provide challenge to the player. Each level will be more challenging than the previous one. 
  This feature has high priority
@@ -96,6 +168,7 @@ There are no assumption or dependencies for the game.
  
  
  
+
 3.1.2	Response Sequences
 UC 01	Multiple levels 
 Description:	The game will have 3 levels that must be cleared to complete the game
@@ -163,9 +236,9 @@ The system shall provide the ability to pause and resume the game.
 
 4.	External Interface Requirements
 4.1	User Interfaces
-The user interface will consist of the main game window that will show the main character, the enemies, obstacles, and HUD that will display: current level, the health, lives, score, coins collected,  pause button and menu button. 
+The user interface will consist of the main game window that will show the main character, the enemies, obstacles, and HUD that will display: current level, the health, lives, pause button and menu button. 
 4.2	Hardware Interfaces
-The player will control the character using the keyboard. The arrows will be used to control the direction of the movement and the space for shooting.
+The player will control the character using the keyboard. The arrows will be used to control the direction of the movement and the space for jumping and “X” for shooting.
 The mouse will be used to click the menu and pause buttons.
 4.3	Software Interfaces
 The only software interface required is Microsoft Windows OS.
@@ -187,12 +260,14 @@ Usability is very important since the game is made to be enjoyable as much as po
 
  
 
+
+
+
 Appendix A: Glossary
 HUD	“Heads-Up Display” will show important information such as:
 
 •	Current level.
+
 •	Health.
+
 •	Lives.
-•	Score.
-•	Coins
-•	Weapons
