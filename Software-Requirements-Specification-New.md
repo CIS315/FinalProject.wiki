@@ -237,24 +237,35 @@ Normal Sequence:	The player selects the resume button.
 The system shall provide the ability to pause and resume the game.
 
 
-4. External Interface Requirements
+4.External Interface Requirements
+
 4.1 User Interfaces
 The user interface will consist of the main game window that will show the main character, the enemies, obstacles, and HUD that will display: current level, the health, lives, pause button and menu button. 
+
 4.2 Hardware Interfaces
 The player will control the character using the keyboard. The arrows will be used to control the direction of the movement and the space for jumping and “X” for shooting.
 The mouse will be used to click the menu and pause buttons.
+
 4.3 Software Interfaces
 The only software interface required is Microsoft Windows OS.
-5.	Other Nonfunctional Requirements
+
+5.Other Nonfunctional Requirements
+
 5.1	Performance Requirements
+
 5.1.1	Game Performance 
+
 •	The game should load and be entirely playable within 5 seconds.
+
 •	The game should respond to events such as shooting within half a second. 
+
 •	The game should respond to clicking “pause” within half a second.
 
 5.2	Security Requirements
 Security is not a major concern because the game is entirely offline.
+
 5.3	Software Quality Attributes
+
 5.3.1	Portability
 The executable file of the game can be run on any Windows platform. The save files could also be transferred.
 
