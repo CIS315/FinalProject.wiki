@@ -3,7 +3,7 @@
 
 ###Class Diagram:
 
-![](http://s7.postimg.org/9wpica0af/Screen_Shot_2015_05_08_at_11_54_39_AM.png)
+![](http://s11.postimg.org/wlocgigpv/Screen_Shot_2015_05_08_at_11_54_39_AM.png)
 
 
 ###State Diagram:
