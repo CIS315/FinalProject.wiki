@@ -2,6 +2,7 @@
 ![](http://s13.postimg.org/f65cam447/use_case.png)
 
 ###Class Diagram:
+
 ![](http://s7.postimg.org/9wpica0af/Screen_Shot_2015_05_08_at_11_54_39_AM.png)
 
 
