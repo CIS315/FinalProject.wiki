@@ -64,7 +64,7 @@ b) Informal methods:
 
 1. Team members can communicate using Whatsapp group. 
 
-2. Team members can also communicate using Google Wave.
+2. Team members can also communicate using Github.
 
 c) Formal: 
 
